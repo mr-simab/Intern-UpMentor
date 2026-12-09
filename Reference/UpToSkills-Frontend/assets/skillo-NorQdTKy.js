@@ -1,0 +1,1 @@
+var e={READING:0,PENCIL:1,WRITING:2,LAPTOP:3,CELEBRATE:4,TROPHY:5,THINKING:6,BOOK_IDEA:7,WINK:8,MAGNIFY:9,STUDY:10,IDEA:11,THUMBS_UP:12,WAVE:13,IDLE:14,LAUGH:15,CRY:15},t=`uptoskills_skillo_tips_off`,n=()=>{try{return sessionStorage.getItem(t)===`1`}catch{return!1}},r=e=>{try{e?sessionStorage.setItem(t,`1`):sessionStorage.removeItem(t)}catch{}};export{n,r,e as t};

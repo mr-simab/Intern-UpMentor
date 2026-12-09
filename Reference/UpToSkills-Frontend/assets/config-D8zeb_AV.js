@@ -1,0 +1,1 @@
+var e=`https://gateway.uptoskills.com`;export{e as t};

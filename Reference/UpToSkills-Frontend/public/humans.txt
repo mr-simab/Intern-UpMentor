@@ -1,0 +1,18 @@
+/* TEAM */
+Lead Software Engineer & Platform Architect: Brahmjot Singh
+Other Developer: None
+
+/* ALUMNI */
+Former Developer: Swapnil Patil
+
+/* THANKS */
+To our users and the team who scales UptoSkills.
+
+/* SITE */
+Last Updated: 2026
+Standards: HTML5, CSS3, ES6+
+Frontend: React (Vite), React Router, TailwindCSS, Framer Motion, TanStack Query
+Backend: Node.js, Express, Socket.io, PM2
+Database: PostgreSQL
+AI: Google Gemini AI, TensorFlow.js
+Services: AWS S3, Firebase, Razorpay, WebRTC

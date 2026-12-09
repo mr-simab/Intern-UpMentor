@@ -1,0 +1,1 @@
+var e={students:`350K+`,colleges:`8k+`,companies:`2300+`,internsHired:`9300+`,placements:`8k+`,placementRate:`85%`,successRate:`95%`,eventsHosted:`450+`,educators:`8.6K+`,googleRating:`4.8`,googleReviews:`4900+`};export{e as t};

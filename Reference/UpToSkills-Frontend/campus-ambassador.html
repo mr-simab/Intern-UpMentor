@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Asset self-heal: must stay the FIRST script, on ONE line, and byte-identical to the CSP hash in public/_headers (sha256 of the text between the tags). Edit it and the hash must be regenerated, or the browser silently blocks it. Why it exists: see the comment above the /assets rules in public/_headers. -->
+    <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://uptoskills.com/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><script>(function(){var KEY='uts-asset-heal',booting=true;addEventListener('load',function(){booting=false;});function firstTry(u){try{var s=JSON.parse(sessionStorage.getItem(KEY)||'[]');if(s.indexOf(u)>-1)return false;s.push(u);sessionStorage.setItem(KEY,JSON.stringify(s));return true;}catch(e){return false;}}function heal(u,n){fetch(u,{cache:'reload',credentials:'same-origin'}).then(function(r){var t=r.headers.get('content-type')||'';if(r.ok&&t.indexOf('text/html')<0){location.reload();}else if(n<3){setTimeout(function(){heal(u,n+1);},2000);}}).catch(function(){if(n<3)setTimeout(function(){heal(u,n+1);},2000);});}addEventListener('error',function(e){var el=e.target;if(!booting||!el||el===window||(el.tagName!=='SCRIPT'&&el.tagName!=='LINK'))return;var u=String(el.src||el.href||'');if(u.indexOf(location.origin+'/assets/')===0&&firstTry(u))heal(u,0);},true);})();</script>
+    
+    <!-- Google Fonts preconnect for fast connection -->
+    
+    
+
+    <!-- RSS auto-discovery — lets browsers/feed readers find the feed from any page -->
+    <link rel="alternate" type="application/rss+xml" title="Uptoskills — Latest Activity" href="https://gateway.uptoskills.com/api/rss/all.xml">
+
+    <!-- Primary Meta Tags -->
+    <!-- description/OG/Twitter title+description+url below are marked data-default="true" —
+         they exist as a safety-net fallback for any response where JS never executes (e.g. the
+         Cloudflare Worker's prerender fetch fails and falls back to serving this raw file as-is).
+         Once React mounts, App.jsx strips every data-default="true" element before react-helmet
+         sets the real per-route tags, so normal (JS-executing) requests never see duplicates. -->
+    <title>Uptoskills: India's AI-Powered Hiring & Career Ecosystem</title>
+    <meta name="title" content="Uptoskills: India's AI-Powered Hiring & Career Ecosystem">
+    <meta name="description" content="AI-powered ecosystem for hiring, engagement, and employer branding connecting colleges, candidates, and corporates." data-default="true">
+    <meta name="keywords" content="Uptoskills, AI platform, jobs India, internships, career growth, skill development, AI assessments, mock interviews, online courses, job placement, upskilling, reskilling, professional development, student platform, learn and earn, premium subscriptions, AI-powered education">
+    <meta name="author" content="Uptoskills Team">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="IN">
+    <meta name="geo.country" content="India">
+    <meta name="geo.placename" content="New Delhi">
+    <meta name="ICBM" content="28.6139, 77.2090">
+    
+    <!-- Language and Locale -->
+    <meta name="language" content="English">
+    <meta http-equiv="content-language" content="en-IN">
+    
+    <!-- Business Information -->
+    <meta name="contact" content="info@uptoskills.com">
+    <meta name="copyright" content="© 2024 Uptoskills. All rights reserved.">
+    <meta name="rating" content="general">
+    <meta name="distribution" content="global">
+    
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/uslogo.webp">
+    <link rel="icon" type="image/png" sizes="16x16" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="180x180" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="152x152" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="144x144" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="120x120" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="114x114" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="76x76" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="72x72" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="60x60" href="/uslogo.webp">
+    <link rel="apple-touch-icon" sizes="57x57" href="/uslogo.webp">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="author" href="/humans.txt" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Uptoskills">
+    <meta property="og:url" content="https://uptoskills.com/" data-default="true">
+    <meta property="og:title" content="Uptoskills: India's AI-Powered Hiring & Career Ecosystem" data-default="true">
+    <meta property="og:description" content="India's first AI-powered ecosystem for hiring, engagement, and employer branding connecting colleges, candidates, and corporates." data-default="true">
+    <meta property="og:image" content="https://uptoskills.com/uslogo.webp">
+    <meta property="og:image:alt" content="Uptoskills - India's AI-powered ecosystem Logo">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:updated_time" content="2026-07-18T00:00:00+05:30">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@uptoskills">
+    <meta name="twitter:creator" content="@uptoskills">
+    <meta name="twitter:url" content="https://uptoskills.com/" data-default="true">
+    <meta name="twitter:title" content="Uptoskills: India's AI-Powered Hiring & Career Ecosystem" data-default="true">
+    <meta name="twitter:description" content="India's first AI-powered ecosystem for hiring, engagement, and employer branding connecting colleges, candidates, and corporates." data-default="true">
+    <meta name="twitter:image" content="https://uptoskills.com/uslogo.webp">
+    <meta name="twitter:image:alt" content="Uptoskills - India's AI-powered ecosystem Logo">
+    
+    <!-- LinkedIn -->
+    <meta property="og:image:secure_url" content="https://uptoskills.com/uslogo.webp">
+    <meta name="linkedin:owner" content="uptoskills">
+    
+    <!-- WhatsApp -->
+    <meta property="og:image:type" content="image/webp">
+    
+    <!-- Theme and App Configuration -->
+    <meta name="theme-color" content="#2563eb">
+    <style>html,body,#root{background-color:#fff;margin:0;padding:0}html.dark,html.dark body,html.dark #root{background-color:#111827}</style>
+    <meta name="msapplication-TileColor" content="#2563eb">
+    <meta name="msapplication-TileImage" content="/uslogo.webp">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Uptoskills">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Uptoskills">
+    
+    <!-- Canonical URL is managed per-route by React Helmet (react-helmet) -->
+    <!-- hreflang alternates are managed per-route by React Helmet -->
+    
+    <script type="module" crossorigin src="/assets/index-DX2cUfgm.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BCiCTKAo.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-C-6psLcy.js">
+    <link rel="modulepreload" crossorigin href="/assets/notifications-BN7CRbOS.js">
+    <link rel="modulepreload" crossorigin href="/assets/config-D8zeb_AV.js">
+    <link rel="modulepreload" crossorigin href="/assets/firebase-DvNhWTU4.js">
+    <link rel="modulepreload" crossorigin href="/assets/api-CLX0ork2.js">
+    <link rel="modulepreload" crossorigin href="/assets/AuthContext-CS-0qJKJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-rJqyJGbk.js">
+    <link rel="modulepreload" crossorigin href="/assets/socket-DX1hyv2e.js">
+    <link rel="modulepreload" crossorigin href="/assets/socketService-BuskswR7.js">
+    <link rel="modulepreload" crossorigin href="/assets/ThemeContext-DQxq7V4i.js">
+    <link rel="modulepreload" crossorigin href="/assets/NotificationPanel-BYjkDA-z.js">
+    <link rel="modulepreload" crossorigin href="/assets/confetti.module-CFieY4CE.js">
+    <link rel="modulepreload" crossorigin href="/assets/animations-BslslYXh.js">
+    <link rel="modulepreload" crossorigin href="/assets/skillo-NorQdTKy.js">
+    <link rel="modulepreload" crossorigin href="/assets/MascotSprite-D5l7hWhZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-7y9sWmk5.js">
+    <link rel="modulepreload" crossorigin href="/assets/holidayConfig-BjJlwPN7.js">
+    <link rel="modulepreload" crossorigin href="/assets/version-DB6k3RI6.js">
+    <link rel="modulepreload" crossorigin href="/assets/IndependenceDay-DSCiU_s0.js">
+    <link rel="modulepreload" crossorigin href="/assets/LoadingScreen-CqYWrBmv.js">
+    <link rel="modulepreload" crossorigin href="/assets/wrappedData-CGVj_e7E.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAppPromotion-BR_6ENS7.js">
+    <link rel="modulepreload" crossorigin href="/assets/MobileSmartBanner-Bbq0Z0Oo.js">
+    <link rel="modulepreload" crossorigin href="/assets/siteStats-9_RuIOCf.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAdminProfile-B9CqHPVU.js">
+    <link rel="modulepreload" crossorigin href="/assets/PullToRefresh-YOUphe9H.js">
+    <link rel="modulepreload" crossorigin href="/assets/Navbar-ESeY23Ob.js">
+    <link rel="stylesheet" crossorigin href="/assets/notifications-D4aCc3Up.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-CTVtBG7_.css">
+  </head>
+  <body>
+    <!-- Structured Data (JSON-LD) moved to body for better practice -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://uptoskills.com/#organization",
+          "name": "Uptoskills",
+          "alternateName": "UptoSkills",
+          "url": "https://uptoskills.com",
+          "logo": "https://uptoskills.com/uslogo.webp",
+          "description": "India's AI-powered ecosystem for hiring, engagement, and employer branding — connecting colleges, candidates, and corporates like never before.",
+          "foundingDate": "2023",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Palam",
+            "addressRegion": "New Delhi",
+            "addressCountry": "IN"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-9319772294",
+            "contactType": "customer service",
+            "email": "info@uptoskills.com",
+            "availableLanguage": ["English", "Hindi"]
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/uptoskills",
+            "https://twitter.com/SkillsUpto",
+            "https://www.facebook.com/uptoskills",
+            "https://instagram.com/uptoskills",
+            "https://youtube.com/channel/UCJzITNWKW5njk0AWkEZxSrw"
+          ],
+          "serviceType": [
+            "Online Education",
+            "Career Development",
+            "Job Placement",
+            "Skill Assessment",
+            "Professional Training"
+          ],
+          "areaServed": {
+            "@type": "Country",
+            "name": "India"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "reviewCount": "4900",
+            "bestRating": "5"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://uptoskills.com/#website",
+          "url": "https://uptoskills.com",
+          "name": "Uptoskills",
+          "description": "India's AI-powered ecosystem for hiring, engagement, and employer branding",
+          "publisher": {
+            "@id": "https://uptoskills.com/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://uptoskills.com/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://uptoskills.com/#educational",
+          "name": "Uptoskills",
+          "url": "https://uptoskills.com",
+          "logo": "https://uptoskills.com/uslogo.webp",
+          "description": "India's AI-powered ecosystem for hiring, engagement, and employer branding — connecting colleges, candidates, and corporates like never before.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Palam",
+            "addressRegion": "New Delhi",
+            "addressCountry": "IN"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-9319772294",
+            "contactType": "admissions",
+            "email": "info@uptoskills.com"
+          },
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Professional Certification",
+            "description": "Industry-recognized certifications for career advancement"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://uptoskills.com"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Noscript fallback for SEO -->
+    <noscript>
+      <h1>Uptoskills: India's AI Hiring & Career Ecosystem</h1>
+      <p>India's first AI-powered ecosystem for hiring, engagement, and employer branding connecting colleges, candidates, and corporates.</p>
+      
+      <h2>About Our Platform</h2>
+      <p>Uptoskills provides comprehensive solutions for the modern workforce. Whether you are a student looking for internships, a professional seeking to upskill, or a corporate entity trying to hire top talent, our platform is designed to meet your needs efficiently. We offer career growth opportunities, skill development programs, and access to premium subscriptions tailored for diverse career goals.</p>
+      
+      <h3>For Colleges and Students</h3>
+      <p>We empower students with AI-driven assessments, mock interviews, and access to premium learning resources. Colleges can leverage our tools to track student progress, participate in campus collaborations, and improve placement rates significantly. Learn and earn through our dedicated programs while preparing for the competitive job market in India.</p>
+      
+      <h3>For Corporate Hiring</h3>
+      <p>Companies can use our advanced AI hiring tools to screen candidates faster and more accurately. We provide end-to-end recruitment solutions that ensure you find the perfect fit for your organizational needs. Let us help you streamline your talent acquisition and enhance your employer branding effectively.</p>
+
+      <h2>Connect With Us</h2>
+      <p>Follow us on our social media platforms to stay updated with the latest news, job postings, and educational content. Reach out through our contact channels for support, partnership inquiries, or general questions regarding our AI-powered learning and hiring ecosystem.</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/company/uptoskills">LinkedIn</a></li>
+        <li><a href="https://twitter.com/SkillsUpto">X (Twitter)</a></li>
+        <li><a href="https://www.facebook.com/uptoskills">Facebook</a></li>
+        <li><a href="https://instagram.com/uptoskills">Instagram</a></li>
+        <li><a href="https://youtube.com/channel/UCJzITNWKW5njk0AWkEZxSrw">YouTube</a></li>
+      </ul>
+      
+      <img src="/uslogo.webp" alt="Uptoskills Logo" width="200" height="100">
+    </noscript>
+    
+    <div id="root" class="bg-white dark:bg-[#181A20]"></div>
+    <!-- Cloudflare Web Analytics -->
+    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4108e6c7adcf4405b3d0817e6a09b5ec"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+    <!-- Google Preferred Sources button (rendered via [google-add-preferred-source-btn] elements) -->
+    <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+  <!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dc9f132ff63d46418541504c25bf9552"}'></script><!-- Cloudflare Pages Analytics --><script>window.__CF$cv$params={r:'a6737041fd810d4b',t:'MTc5NjgxMzMxNw==',u:'01a25a6b656677fd8a3aab871fa89b14',ut:'CtcZwKYLEpLH4Ynha_U989ZNqh4g3ZDHvsbCpHS9pnzp-DJtFfAkiU6D8_wiycwdNHLJUiiR1rJ3Zq0vzZkHhUlm3OjKhHaZh4NQX7UFdRSYytlelJ62Z8RIEbHkRu_IcpSV9co0bheuB7NvQiuOZfd2rHNcdgW65WmFB3mrY-cLjiV1Gk5Kwfu8tWR9afFyxw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6737041fd810d4b',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

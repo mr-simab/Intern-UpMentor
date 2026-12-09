@@ -1,0 +1,12 @@
+node_modules
+.git
+.env
+backend/.env
+backend/.env.*
+*.log
+Dockerfile
+docker-compose.yml
+README.md
+frontend
+backup
+*.bak
